@@ -1,0 +1,4 @@
+import * as m from '../src/fit.js';
+const box=(x0,z0,x1,z1,h)=>{const v=[[x0,0,z0],[x1,0,z0],[x1,0,z1],[x0,0,z1],[x0,h,z0],[x1,h,z0],[x1,h,z1],[x0,h,z1]],f=[4,5,6,4,6,7,0,1,5,0,5,4,1,2,6,1,6,5,2,3,7,2,7,6,3,0,4,3,4,7];return f.flatMap(i=>v[i])}; let bad=0;
+for(const [a,k,slab] of [[.7,20,0],[2.4,3,0],[4.9,.4,1],[1.57,111,1]]){const P=new Float32Array([...box(0,0,4,1,1),...box(0,1,1,3,2),...(slab?box(-2,-2,6,5,.05).map((v,i)=>i%3===1?v-.05:v):[])]),rot=(x,z)=>[x*Math.cos(a)*k+z*Math.sin(a)*k+5,-x*Math.sin(a)*k+z*Math.cos(a)*k-9],poly=[[0,0],[4,0],[4,1],[1,1],[1,3],[0,3]].flatMap(p=>rot(...p)),c=rot(.5,.5),f=m.fit(P,null,[{p:poly,h:2*k}],{x:c[0],z:c[1]}),Q=m.apply(P,f),w=rot(0,0),e=Math.hypot(Q[0]-w[0],Q[2]-w[1])/k;if(f.over<.85||e>.25||Math.abs(f.k/k-1)>.08)bad++;console.log('turn',a,'→',f.yaw.toFixed(2),'scale',k,'→',f.k.toFixed(2),'overlap',f.over.toFixed(2),'corner off by',(e*100).toFixed(0)+'% of its width');}
+console.log(bad?'FAIL '+bad:'all right');

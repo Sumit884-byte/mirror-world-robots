@@ -1,0 +1,14 @@
+Map data (c) OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright
+Map tiles: OpenFreeMap, OpenMapTiles
+Address search: Nominatim (OpenStreetMap), Photon by komoot
+Elevation: Terrain Tiles (AWS Open Data)
+Satellite colour: NASA Blue Marble
+Towns: GeoNames, CC BY 4.0, https://www.geonames.org
+three.js, MIT, https://github.com/mrdoob/three.js
+Rapier, Apache 2.0, https://github.com/dimforge/rapier
+MuJoCo, Apache 2.0, https://github.com/google-deepmind/mujoco
+Landmark models: found by the game on Sketchfab and loaded from the Objaverse collection, https://objaverse.allenai.org (CC BY, CC BY-SA or CC0 only). The author and licence of each model on screen is listed in the game under "OpenStreetMap contributors"
+Landmark facts and photos read by the AI: Wikipedia, Wikidata, Wikimedia Commons, Panoramax
+TinyCLIP ViT-8M-16 (the photo-reading AI), MIT, https://github.com/microsoft/Cream/tree/main/TinyCLIP
+ONNX Runtime Web, MIT, https://github.com/microsoft/onnxruntime
+Bridge models: 3D Model Repository, https://3dmr.eu (CC0 or CC BY), then Sketchfab and Objaverse

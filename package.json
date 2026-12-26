@@ -1,0 +1,16 @@
+{
+  "name": "mirror-world-robots",
+  "version": "1.0.0",
+  "description": "Build a robot, then drop it into any real place on a mirrored, empty Earth.",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@mujoco/mujoco": "^4.2.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

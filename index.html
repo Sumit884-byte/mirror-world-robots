@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1c2a3f">
+<title>Mirror world robots</title>
+<meta name="claude:search" content="A 3D game set in a mirror-flipped, empty copy of the Earth. Search a town, landmark, coordinates or map link, land on that exact spot, then build a giant robot and pilot it through detailed streets, hills and towers that topple. 212 famous places use real map data and everywhere else is generated. A lab mode builds small wheeled or six-legged robots with real MuJoCo physics, tests them on a track, and lets them explore the city streets. Mecha sandbox, robot simulator, city explorer.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="src/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body class="load">
+<canvas id="c" aria-label="3D view of the mirrored city and your robot"></canvas>
+<header><h1>Mirror world</h1><div id="modes" role="group" aria-label="Mode"><button id="m-giant" aria-pressed="true">Giants</button><button id="m-lab" aria-pressed="false">Lab</button></div><button id="city" aria-haspopup="dialog">Choose a place</button><button id="mute" aria-pressed="false" aria-label="Sound on"><span>Sound on</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="on" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.5a8 8 0 0 1 0 11"/><path class="off" d="M16 9.5l5 5m0-5l-5 5"/></svg></button></header>
+
+<section id="shop" aria-label="Robot workshop">
+  <div class="top"><input id="name" maxlength="18" aria-label="Robot name" spellcheck="false"><button id="undo">Undo</button><button id="rand">Surprise me</button></div>
+  <nav id="tabs" class="scroll" role="tablist"></nav>
+  <div id="pane"></div>
+  <dl id="stats"></dl>
+  <button id="go" class="go">Pilot it</button>
+</section>
+
+<section id="hud" aria-label="Pilot display">
+  <div id="card"><button id="cardt" aria-expanded="true" aria-controls="tests"><span>Test sheet</span><i id="cardn"></i></button><ol id="tests"></ol></div>
+  <div id="gauge"><span id="spd">0</span> km/h <i id="alt"></i><div id="fuel"><i></i></div></div>
+  <p id="keys"><kbd>W A S D</kbd> walk <kbd>Space</kbd> <span id="kj">jump</span> <kbd>J</kbd> left arm <kbd>K</kbd> right arm <span id="kb"><kbd>L</kbd> rails</span> <kbd>Drag</kbd> look</p>
+  <div id="acts"><button id="shopb">Workshop</button><button id="reset">Restore city</button></div>
+  <div id="stick"><i></i></div><div id="pads"><button data-k="KeyJ">Left arm</button><button data-k="KeyK">Right arm</button><button data-k="Space">Jump</button><button data-k="KeyL" id="padB">Rails</button></div>
+</section>
+<section id="lab" aria-label="Robot lab">
+  <div class="top"><h2>Real physics lab</h2><button id="labundo" disabled>Undo</button></div>
+  <div id="labpane"></div>
+  <div id="labfacts"></div>
+  <div class="two"><button id="labgo" class="go">Run the test</button><button id="labroam" class="go alt">Explore the city</button></div>
+</section>
+<section id="labhud" aria-label="Test readings">
+  <div class="gs"><div class="big"><span id="labv">0</span> m/s <em id="labt"></em></div>
+  <div id="g-load">Motor torque <b></b><u><i></i></u></div><div id="g-pow">Power <b></b><u><i></i></u></div><div id="g-tilt">Tilt <b></b><u><i></i></u></div><div id="g-slip">Wheel slip <b></b><u><i></i></u></div></div>
+  <div id="labacts"><button id="labauto">Drive it yourself</button><button id="labstop">Stop</button></div>
+  <div id="labprog"><span id="labnext"></span><div id="labline"></div></div>
+</section>
+<div id="verdict" role="dialog" aria-label="Test result" hidden><h2></h2><p id="vwhy"></p><p><b>Try this:</b> <span id="vfix"></span></p><div class="row"><button id="vedit" class="hotb">Change the robot</button><button id="vagain">Run again</button></div></div>
+<section id="atlas" role="dialog" aria-label="Choose a place on Earth">
+  <div class="top"><h2>Go anywhere on Earth</h2><button id="near" aria-pressed="false">Street map</button><button id="atlasx">Close</button></div>
+  <input id="find" type="search" placeholder="Address, landmark or map link" aria-label="Search an address, landmark, town, coordinates or map link" autocomplete="off" spellcheck="false">
+  <div id="found"></div>
+  <canvas id="plan" aria-label="Street map of this area. Tap to choose where to land."></canvas>
+  <div id="pick"><b id="pickname"></b><span id="pickinfo"></span></div>
+  <div class="two"><button id="drop" class="go">Drop in</button><button id="luck" class="go alt">Surprise me</button></div>
+</section>
+<div id="toast" role="status"></div>
+<div id="load"><strong>Stepping through the mirror</strong><p id="lt">Loading the Earth</p><div><i></i></div></div>
+<details id="osm"><summary>© OpenStreetMap contributors</summary><p><span id="src"></span><br>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://openfreemap.org">OpenFreeMap</a>, <a href="https://openmaptiles.org">OpenMapTiles</a>. Elevation: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>. Satellite colour: NASA. Address search: <a href="https://nominatim.org">Nominatim</a>, <a href="https://photon.komoot.io">Photon</a>. Towns: <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0). Photos read by the AI: <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, <a href="https://panoramax.xyz">Panoramax</a><span id="mcr"></span></p></details>
+<script type="module" src="src/main.js"></script>
+</body></html>

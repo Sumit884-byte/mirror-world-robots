@@ -1,0 +1,1106 @@
+[
+[
+"taj-mahal-agra",
+"Taj Mahal, Agra",
+27.17501,
+78.0421
+],
+[
+"howrah-bridge-kolkata",
+"Howrah Bridge, Kolkata",
+22.58509,
+88.34683
+],
+[
+"victoria-memorial-kolkata",
+"Victoria Memorial, Kolkata",
+22.54496,
+88.34255
+],
+[
+"park-street-kolkata",
+"Park Street, Kolkata",
+22.55516,
+88.35012
+],
+[
+"dakshineswar-kali-temple-kolkata",
+"Dakshineswar Kali Temple, Kolkata",
+22.65483,
+88.35758
+],
+[
+"eden-gardens-kolkata",
+"Eden Gardens, Kolkata",
+22.56459,
+88.34325
+],
+[
+"science-city-kolkata",
+"Science City, Kolkata",
+22.54006,
+88.39585
+],
+[
+"india-gate-new-delhi",
+"India Gate, New Delhi",
+28.61293,
+77.22949
+],
+[
+"red-fort-delhi",
+"Red Fort, Delhi",
+28.65608,
+77.2408
+],
+[
+"qutub-minar-delhi",
+"Qutub Minar, Delhi",
+28.52479,
+77.18622
+],
+[
+"lotus-temple-delhi",
+"Lotus Temple, Delhi",
+28.55336,
+77.25861
+],
+[
+"humayun-s-tomb-delhi",
+"Humayun's Tomb, Delhi",
+28.59329,
+77.25065
+],
+[
+"akshardham-delhi",
+"Akshardham, Delhi",
+28.61252,
+77.27732
+],
+[
+"rashtrapati-bhavan-new-delhi",
+"Rashtrapati Bhavan, New Delhi",
+28.61436,
+77.19959
+],
+[
+"gateway-of-india-mumbai",
+"Gateway of India, Mumbai",
+18.92197,
+72.83457
+],
+[
+"chhatrapati-shivaji-terminus-mumbai",
+"Chhatrapati Shivaji Terminus, Mumbai",
+18.93986,
+72.83552
+],
+[
+"wankhede-stadium-mumbai",
+"Wankhede Stadium, Mumbai",
+18.93855,
+72.82574
+],
+[
+"juhu-beach-mumbai",
+"Juhu Beach, Mumbai",
+19.12215,
+72.81873
+],
+[
+"bandra-kurla-complex-mumbai",
+"Bandra Kurla Complex, Mumbai",
+19.06066,
+72.85468
+],
+[
+"charminar-hyderabad",
+"Charminar, Hyderabad",
+17.3616,
+78.47464
+],
+[
+"hitec-city-hyderabad",
+"HITEC City, Hyderabad",
+17.4435,
+78.3772
+],
+[
+"golconda-fort-hyderabad",
+"Golconda Fort, Hyderabad",
+17.38337,
+78.4011
+],
+[
+"hawa-mahal-jaipur",
+"Hawa Mahal, Jaipur",
+26.92393,
+75.82687
+],
+[
+"amber-fort-jaipur",
+"Amber Fort, Jaipur",
+26.98607,
+75.85008
+],
+[
+"golden-temple-amritsar",
+"Golden Temple, Amritsar",
+31.61998,
+74.87653
+],
+[
+"mysore-palace-mysuru",
+"Mysore Palace, Mysuru",
+12.30522,
+76.65538
+],
+[
+"vidhana-soudha-bengaluru",
+"Vidhana Soudha, Bengaluru",
+12.9796,
+77.5912
+],
+[
+"mg-road-bengaluru",
+"MG Road, Bengaluru",
+12.9755,
+77.6068
+],
+[
+"lalbagh-botanical-garden-bengaluru",
+"Lalbagh Botanical Garden, Bengaluru",
+12.94886,
+77.58691
+],
+[
+"marina-beach-chennai",
+"Marina Beach, Chennai",
+13.0534,
+80.28333
+],
+[
+"meenakshi-temple-madurai",
+"Meenakshi Temple, Madurai",
+9.91889,
+78.11955
+],
+[
+"brihadeeswarar-temple-thanjavur",
+"Brihadeeswarar Temple, Thanjavur",
+10.78258,
+79.13138
+],
+[
+"konark-sun-temple",
+"Konark Sun Temple",
+19.88756,
+86.09449
+],
+[
+"jagannath-temple-puri",
+"Jagannath Temple, Puri",
+19.80477,
+85.81808
+],
+[
+"mahabodhi-temple-bodh-gaya",
+"Mahabodhi Temple, Bodh Gaya",
+24.69593,
+84.99139
+],
+[
+"golghar-patna",
+"Golghar, Patna",
+25.62029,
+85.13947
+],
+[
+"dashashwamedh-ghat-varanasi",
+"Dashashwamedh Ghat, Varanasi",
+25.30693,
+83.01065
+],
+[
+"bara-imambara-lucknow",
+"Bara Imambara, Lucknow",
+26.86966,
+80.91351
+],
+[
+"sabarmati-ashram-ahmedabad",
+"Sabarmati Ashram, Ahmedabad",
+23.06017,
+72.58064
+],
+[
+"statue-of-unity",
+"Statue of Unity",
+21.83798,
+73.71916
+],
+[
+"city-palace-udaipur",
+"City Palace, Udaipur",
+24.57647,
+73.68358
+],
+[
+"mehrangarh-fort-jodhpur",
+"Mehrangarh Fort, Jodhpur",
+26.298,
+73.01837
+],
+[
+"jaisalmer-fort",
+"Jaisalmer Fort",
+26.91277,
+70.91249
+],
+[
+"shaniwar-wada-pune",
+"Shaniwar Wada, Pune",
+18.51938,
+73.85536
+],
+[
+"fort-kochi",
+"Fort Kochi",
+9.96757,
+76.24219
+],
+[
+"calangute-beach-goa",
+"Calangute Beach, Goa",
+15.54249,
+73.75556
+],
+[
+"mall-road-shimla",
+"Mall Road, Shimla",
+31.10477,
+77.16172
+],
+[
+"dal-lake-srinagar",
+"Dal Lake, Srinagar",
+34.11372,
+74.87001
+],
+[
+"lingaraj-temple-bhubaneswar",
+"Lingaraj Temple, Bhubaneswar",
+20.23837,
+85.83372
+],
+[
+"sanchi-stupa",
+"Sanchi Stupa",
+23.4793,
+77.7398
+],
+[
+"hampi-virupaksha-temple",
+"Hampi Virupaksha Temple",
+15.33517,
+76.45868
+],
+[
+"rock-garden-chandigarh",
+"Rock Garden, Chandigarh",
+30.7532,
+76.80663
+],
+[
+"boudhanath-kathmandu",
+"Boudhanath, Kathmandu",
+27.721,
+85.36225
+],
+[
+"tiger-s-nest-monastery-paro",
+"Tiger's Nest Monastery, Paro",
+27.49193,
+89.36344
+],
+[
+"national-parliament-house-dhaka",
+"National Parliament House, Dhaka",
+23.76229,
+90.37855
+],
+[
+"badshahi-mosque-lahore",
+"Badshahi Mosque, Lahore",
+31.58813,
+74.30935
+],
+[
+"faisal-mosque-islamabad",
+"Faisal Mosque, Islamabad",
+33.72999,
+73.03734
+],
+[
+"sigiriya",
+"Sigiriya",
+7.94981,
+80.74635
+],
+[
+"tokyo-tower",
+"Tokyo Tower",
+35.65845,
+139.74554
+],
+[
+"tokyo-skytree",
+"Tokyo Skytree",
+35.71005,
+139.81071
+],
+[
+"shibuya-crossing-tokyo",
+"Shibuya Crossing, Tokyo",
+35.65948,
+139.70057
+],
+[
+"sensoji-temple-tokyo",
+"Sensoji Temple, Tokyo",
+35.7148,
+139.7967
+],
+[
+"akihabara-station-tokyo",
+"Akihabara Station, Tokyo",
+35.69853,
+139.77389
+],
+[
+"osaka-castle",
+"Osaka Castle",
+34.68718,
+135.5254
+],
+[
+"dotonbori-osaka",
+"Dotonbori, Osaka",
+34.66848,
+135.50259
+],
+[
+"fushimi-inari-taisha-kyoto",
+"Fushimi Inari Taisha, Kyoto",
+34.96752,
+135.77971
+],
+[
+"kinkakuji-kyoto",
+"Kinkakuji, Kyoto",
+35.03952,
+135.72953
+],
+[
+"himeji-castle",
+"Himeji Castle",
+34.83933,
+134.69402
+],
+[
+"hiroshima-peace-memorial",
+"Hiroshima Peace Memorial",
+34.39318,
+132.4523
+],
+[
+"forbidden-city-beijing",
+"Forbidden City, Beijing",
+39.91728,
+116.39077
+],
+[
+"oriental-pearl-tower-shanghai",
+"Oriental Pearl Tower, Shanghai",
+31.24195,
+121.49526
+],
+[
+"the-bund-shanghai",
+"The Bund, Shanghai",
+31.23534,
+121.48763
+],
+[
+"victoria-peak-hong-kong",
+"Victoria Peak, Hong Kong",
+22.27604,
+114.14546
+],
+[
+"taipei-101",
+"Taipei 101",
+25.03384,
+121.5645
+],
+[
+"gyeongbokgung-seoul",
+"Gyeongbokgung, Seoul",
+37.5788,
+126.977
+],
+[
+"n-seoul-tower",
+"N Seoul Tower",
+37.55127,
+126.98828
+],
+[
+"petronas-towers-kuala-lumpur",
+"Petronas Towers, Kuala Lumpur",
+3.15797,
+101.7112
+],
+[
+"wat-arun-bangkok",
+"Wat Arun, Bangkok",
+13.7439,
+100.48851
+],
+[
+"grand-palace-bangkok",
+"Grand Palace, Bangkok",
+13.74935,
+100.49186
+],
+[
+"angkor-wat",
+"Angkor Wat",
+13.41252,
+103.86659
+],
+[
+"hoan-kiem-lake-hanoi",
+"Hoan Kiem Lake, Hanoi",
+21.02883,
+105.85254
+],
+[
+"borobudur",
+"Borobudur",
+-7.60796,
+110.20433
+],
+[
+"monas-jakarta",
+"Monas, Jakarta",
+-6.17665,
+106.82653
+],
+[
+"gardens-by-the-bay-singapore",
+"Gardens by the Bay, Singapore",
+1.28115,
+103.86496
+],
+[
+"rizal-park-manila",
+"Rizal Park, Manila",
+14.5826,
+120.9787
+],
+[
+"burj-al-arab-dubai",
+"Burj Al Arab, Dubai",
+25.14133,
+55.1854
+],
+[
+"palm-jumeirah-dubai",
+"Palm Jumeirah, Dubai",
+25.1124,
+55.139
+],
+[
+"sheikh-zayed-grand-mosque-abu-dhabi",
+"Sheikh Zayed Grand Mosque, Abu Dhabi",
+24.41245,
+54.47427
+],
+[
+"kaaba-mecca",
+"Kaaba, Mecca",
+21.42251,
+39.82619
+],
+[
+"kingdom-centre-riyadh",
+"Kingdom Centre, Riyadh",
+24.71138,
+46.67435
+],
+[
+"dome-of-the-rock-jerusalem",
+"Dome of the Rock, Jerusalem",
+31.77802,
+35.2353
+],
+[
+"al-khazneh-petra",
+"Al-Khazneh, Petra",
+30.32208,
+35.45153
+],
+[
+"azadi-tower-tehran",
+"Azadi Tower, Tehran",
+35.69974,
+51.33806
+],
+[
+"naqsh-e-jahan-square-isfahan",
+"Naqsh-e Jahan Square, Isfahan",
+32.6581,
+51.67736
+],
+[
+"galata-tower-istanbul",
+"Galata Tower, Istanbul",
+41.02564,
+28.97421
+],
+[
+"registan-samarkand",
+"Registan, Samarkand",
+39.65478,
+66.97576
+],
+[
+"louvre-museum-paris",
+"Louvre Museum, Paris",
+48.86115,
+2.33803
+],
+[
+"notre-dame-paris",
+"Notre-Dame, Paris",
+48.85294,
+2.35005
+],
+[
+"arc-de-triomphe-paris",
+"Arc de Triomphe, Paris",
+48.87378,
+2.29504
+],
+[
+"sacre-cur-paris",
+"Sacré-Cœur, Paris",
+48.88681,
+2.34302
+],
+[
+"palace-of-versailles",
+"Palace of Versailles",
+48.80443,
+2.12029
+],
+[
+"mont-saint-michel",
+"Mont Saint-Michel",
+48.63595,
+-1.51146
+],
+[
+"big-ben-london",
+"Big Ben, London",
+51.5007,
+-0.12457
+],
+[
+"tower-bridge-london",
+"Tower Bridge, London",
+51.50552,
+-0.07537
+],
+[
+"buckingham-palace-london",
+"Buckingham Palace, London",
+51.50083,
+-0.143
+],
+[
+"wembley-stadium-london",
+"Wembley Stadium, London",
+51.55607,
+-0.2796
+],
+[
+"trafalgar-square-london",
+"Trafalgar Square, London",
+51.50845,
+-0.12845
+],
+[
+"stonehenge",
+"Stonehenge",
+51.17883,
+-1.82618
+],
+[
+"edinburgh-castle",
+"Edinburgh Castle",
+55.94869,
+-3.20043
+],
+[
+"old-trafford-manchester",
+"Old Trafford, Manchester",
+53.46311,
+-2.29139
+],
+[
+"brandenburg-gate-berlin",
+"Brandenburg Gate, Berlin",
+52.51627,
+13.3777
+],
+[
+"alexanderplatz-berlin",
+"Alexanderplatz, Berlin",
+52.52198,
+13.41364
+],
+[
+"cologne-cathedral",
+"Cologne Cathedral",
+50.9413,
+6.95814
+],
+[
+"neuschwanstein-castle",
+"Neuschwanstein Castle",
+47.55755,
+10.7497
+],
+[
+"marienplatz-munich",
+"Marienplatz, Munich",
+48.13674,
+11.57696
+],
+[
+"st-peter-s-basilica-vatican",
+"St. Peter's Basilica, Vatican",
+41.90216,
+12.45371
+],
+[
+"trevi-fountain-rome",
+"Trevi Fountain, Rome",
+41.90098,
+12.48328
+],
+[
+"leaning-tower-of-pisa",
+"Leaning Tower of Pisa",
+43.72302,
+10.39663
+],
+[
+"florence-cathedral",
+"Florence Cathedral",
+43.7731,
+11.256
+],
+[
+"milan-cathedral",
+"Milan Cathedral",
+45.46417,
+9.19161
+],
+[
+"piazza-san-marco-venice",
+"Piazza San Marco, Venice",
+45.43426,
+12.33867
+],
+[
+"pompeii-archaeological-park",
+"Pompeii Archaeological Park",
+40.7497,
+14.4848
+],
+[
+"sagrada-familia-barcelona",
+"Sagrada Família, Barcelona",
+41.40399,
+2.17512
+],
+[
+"camp-nou-barcelona",
+"Camp Nou, Barcelona",
+41.38088,
+2.12282
+],
+[
+"plaza-mayor-madrid",
+"Plaza Mayor, Madrid",
+40.41539,
+-3.707
+],
+[
+"santiago-bernabeu-stadium-madrid",
+"Santiago Bernabéu Stadium, Madrid",
+40.45237,
+-3.69073
+],
+[
+"alhambra-granada",
+"Alhambra, Granada",
+37.17605,
+-3.58811
+],
+[
+"belem-tower-lisbon",
+"Belém Tower, Lisbon",
+38.69159,
+-9.21593
+],
+[
+"acropolis-of-athens",
+"Acropolis of Athens",
+37.97169,
+23.72632
+],
+[
+"charles-bridge-prague",
+"Charles Bridge, Prague",
+50.08618,
+14.41361
+],
+[
+"schonbrunn-palace-vienna",
+"Schönbrunn Palace, Vienna",
+48.18499,
+16.31157
+],
+[
+"hungarian-parliament-building-budapest",
+"Hungarian Parliament Building, Budapest",
+47.50705,
+19.04592
+],
+[
+"dam-square-amsterdam",
+"Dam Square, Amsterdam",
+52.37312,
+4.89235
+],
+[
+"atomium-brussels",
+"Atomium, Brussels",
+50.89492,
+4.34138
+],
+[
+"grand-place-brussels",
+"Grand Place, Brussels",
+50.84673,
+4.35241
+],
+[
+"matterhorn",
+"Matterhorn",
+45.9764,
+7.6586
+],
+[
+"jet-d-eau-geneva",
+"Jet d'Eau, Geneva",
+46.20738,
+6.15589
+],
+[
+"nyhavn-copenhagen",
+"Nyhavn, Copenhagen",
+55.67974,
+12.59089
+],
+[
+"gamla-stan-stockholm",
+"Gamla Stan, Stockholm",
+59.3233,
+18.067
+],
+[
+"oslo-opera-house",
+"Oslo Opera House",
+59.90752,
+10.75268
+],
+[
+"helsinki-cathedral",
+"Helsinki Cathedral",
+60.17042,
+24.95218
+],
+[
+"hallgrimskirkja-reykjavik",
+"Hallgrímskirkja, Reykjavik",
+64.1418,
+-21.92671
+],
+[
+"red-square-moscow",
+"Red Square, Moscow",
+55.75359,
+37.6215
+],
+[
+"hermitage-museum-saint-petersburg",
+"Hermitage Museum, Saint Petersburg",
+59.94121,
+30.31549
+],
+[
+"wawel-castle-krakow",
+"Wawel Castle, Kraków",
+50.05441,
+19.93602
+],
+[
+"statue-of-liberty-new-york",
+"Statue of Liberty, New York",
+40.68925,
+-74.04455
+],
+[
+"times-square-new-york",
+"Times Square, New York",
+40.75726,
+-73.9859
+],
+[
+"empire-state-building-new-york",
+"Empire State Building, New York",
+40.74844,
+-73.98566
+],
+[
+"central-park-new-york",
+"Central Park, New York",
+40.78277,
+-73.96536
+],
+[
+"brooklyn-bridge-new-york",
+"Brooklyn Bridge, New York",
+40.70108,
+-73.99038
+],
+[
+"one-world-trade-center-new-york",
+"One World Trade Center, New York",
+40.713,
+-74.01319
+],
+[
+"golden-gate-bridge-san-francisco",
+"Golden Gate Bridge, San Francisco",
+37.8199,
+-122.4783
+],
+[
+"alcatraz-island-san-francisco",
+"Alcatraz Island, San Francisco",
+37.82672,
+-122.42276
+],
+[
+"hollywood-walk-of-fame-los-angeles",
+"Hollywood Walk of Fame, Los Angeles",
+34.10166,
+-118.34343
+],
+[
+"griffith-observatory-los-angeles",
+"Griffith Observatory, Los Angeles",
+34.11822,
+-118.30029
+],
+[
+"santa-monica-pier",
+"Santa Monica Pier",
+34.0089,
+-118.4974
+],
+[
+"white-house-washington",
+"White House, Washington",
+38.89764,
+-77.03655
+],
+[
+"lincoln-memorial-washington",
+"Lincoln Memorial, Washington",
+38.88926,
+-77.05021
+],
+[
+"united-states-capitol-washington",
+"United States Capitol, Washington",
+38.88981,
+-77.00902
+],
+[
+"space-needle-seattle",
+"Space Needle, Seattle",
+47.62051,
+-122.3493
+],
+[
+"las-vegas-strip",
+"Las Vegas Strip",
+36.11942,
+-115.17425
+],
+[
+"mount-rushmore",
+"Mount Rushmore",
+43.8791,
+-103.4591
+],
+[
+"niagara-falls",
+"Niagara Falls",
+43.0796,
+-79.0757
+],
+[
+"cn-tower-toronto",
+"CN Tower, Toronto",
+43.64256,
+-79.38709
+],
+[
+"chateau-frontenac-quebec",
+"Château Frontenac, Quebec",
+46.81182,
+-71.20514
+],
+[
+"zocalo-mexico-city",
+"Zócalo, Mexico City",
+19.43265,
+-99.1332
+],
+[
+"chichen-itza",
+"Chichen Itza",
+20.68288,
+-88.56872
+],
+[
+"christ-the-redeemer-rio-de-janeiro",
+"Christ the Redeemer, Rio de Janeiro",
+-22.95192,
+-43.21046
+],
+[
+"maracana-rio-de-janeiro",
+"Maracanã, Rio de Janeiro",
+-22.9121,
+-43.2302
+],
+[
+"avenida-paulista-sao-paulo",
+"Avenida Paulista, São Paulo",
+-23.55649,
+-46.66181
+],
+[
+"machu-picchu",
+"Machu Picchu",
+-13.16434,
+-72.54501
+],
+[
+"obelisco-buenos-aires",
+"Obelisco, Buenos Aires",
+-34.60371,
+-58.38163
+],
+[
+"moai-ahu-tongariki-easter-island",
+"Moai Ahu Tongariki, Easter Island",
+-27.1258,
+-109.2769
+],
+[
+"table-mountain-cape-town",
+"Table Mountain, Cape Town",
+-33.95906,
+18.40387
+],
+[
+"great-sphinx-of-giza",
+"Great Sphinx of Giza",
+29.97528,
+31.13751
+],
+[
+"karnak-temple-luxor",
+"Karnak Temple, Luxor",
+25.7188,
+32.6573
+],
+[
+"hassan-ii-mosque-casablanca",
+"Hassan II Mosque, Casablanca",
+33.60822,
+-7.63247
+],
+[
+"jemaa-el-fnaa-marrakesh",
+"Jemaa el-Fnaa, Marrakesh",
+31.62583,
+-7.98892
+],
+[
+"victoria-falls",
+"Victoria Falls",
+-17.9243,
+25.8572
+],
+[
+"sydney-opera-house",
+"Sydney Opera House",
+-33.8572,
+151.21512
+],
+[
+"sydney-harbour-bridge",
+"Sydney Harbour Bridge",
+-33.85212,
+151.21078
+],
+[
+"flinders-street-station-melbourne",
+"Flinders Street Station, Melbourne",
+-37.8183,
+144.9671
+],
+[
+"uluru",
+"Uluru",
+-25.34486,
+131.03252
+],
+[
+"sky-tower-auckland",
+"Sky Tower, Auckland",
+-36.84846,
+174.76218
+]
+]
