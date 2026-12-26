@@ -4,6 +4,8 @@ Build a robot, then drop it into any real place on a mirrored, empty copy of the
 
 **Play it:** https://mirror-world-robots.vercel.app (mirror: https://mirror-world-robots.netlify.app)
 
+**Watch the demo (1 minute):** https://youtu.be/26EljI8QODM
+
 It runs in the browser on computers, tablets and phones. There is nothing to install and no account.
 
 ## What you can do
