@@ -12,3 +12,5 @@ Landmark facts and photos read by the AI: Wikipedia, Wikidata, Wikimedia Commons
 TinyCLIP ViT-8M-16 (the photo-reading AI), MIT, https://github.com/microsoft/Cream/tree/main/TinyCLIP
 ONNX Runtime Web, MIT, https://github.com/microsoft/onnxruntime
 Bridge models: 3D Model Repository, https://3dmr.eu (CC0 or CC BY), then Sketchfab and Objaverse
+Models in the README screenshots: "Colosseum" by Tanya Shkredova (CC BY, https://sketchfab.com/3d-models/705569a774cb424c9d67d3e175dffdce), "TAJ MAHAL" by THE CUBE GUY (CC BY, https://sketchfab.com/3d-models/c8eb2e89098746898b94f0b556ecdefe), and Golden Gate Bridge, Tower Bridge and Brooklyn Bridge from the 3D Model Repository (CC0). The game scales, turns and recolours them to fit the map
+README title art: made with ChatGPT

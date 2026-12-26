@@ -1,5 +1,7 @@
 # Mirror World Robots
 
+[![Mirror World Robots title art: a giant robot beside a red bridge. Click to watch the demo.](docs/images/cover.jpg)](https://youtu.be/26EljI8QODM)
+
 Build a robot, then drop it into any real place on a mirrored, empty copy of the Earth.
 
 **Play it:** https://mirror-world-robots.vercel.app (mirror: https://mirror-world-robots.netlify.app)
@@ -7,6 +9,29 @@ Build a robot, then drop it into any real place on a mirrored, empty copy of the
 **Watch the demo (1 minute):** https://youtu.be/26EljI8QODM
 
 It runs in the browser on computers, tablets and phones. There is nothing to install and no account.
+
+## Screenshots
+
+All of these are from the game itself.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/golden-gate.jpg" alt="A giant robot running across the Golden Gate Bridge"><br>Running across the Golden Gate Bridge</td>
+    <td width="50%"><img src="docs/images/builder.jpg" alt="The robot builder with a choice of heads and a Pilot it button"><br>Building a giant from parts</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/taj-mahal.jpg" alt="The Taj Mahal beside the river in Agra"><br>Taj Mahal, Agra</td>
+    <td width="50%"><img src="docs/images/colosseum.jpg" alt="A giant robot standing in front of the Colosseum"><br>Colosseum, Rome</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/tower-bridge.jpg" alt="A giant robot walking over Tower Bridge"><br>Walking over Tower Bridge, London</td>
+    <td width="50%"><img src="docs/images/falling-tower.jpg" alt="A tower block tipping over while a robot watches"><br>A tower falling in the City of London</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/layers.jpg" alt="Brooklyn Bridge with bridges in orange, water in blue and parks in green"><br>Layers switched on at Brooklyn Bridge</td>
+    <td width="50%"><img src="docs/images/lab.jpg" alt="A small four-wheeled robot on a street"><br>A small robot built in the lab</td>
+  </tr>
+</table>
 
 ## What you can do
 
