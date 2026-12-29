@@ -35,7 +35,8 @@ All of these are from the game itself.
 
 ## What you can do
 
-- **Giants:** pick a head, body, arms and legs, then walk, fly, punch and fire your way through a real city. Towers topple.
+- **Giants:** pick a head, body, arms and legs, then walk, fly, punch and fire your way through a real city. Towers topple, and the rubble clears itself after a few seconds.
+- **Explore or Game:** Explore is the default, with no clock and a rocket that never runs out. Game is a race: reach beacons for more time, grab energy cells to refill the rocket, and fell buildings for points. Your best score is kept in the browser.
 - **Lab:** build a small wheeled or six-legged robot and test it with MuJoCo, the physics engine used in robotics research. Motor torque, power, tilt and wheel slip are shown live.
 - **The whole Earth:** search an address, a landmark, coordinates or a map link and land on that exact spot. Streets, buildings, hills, water and railways come from open map data.
 - **Bridges:** each deck runs at a sensible height, and you can walk or drive over it. Suspension, cable-stayed, cantilever, arch and stone bridges are built from their known type and measurements.
@@ -43,7 +44,7 @@ All of these are from the game itself.
 
 ## How a place gets its real look
 
-The first time you open a place, a small vision model (TinyCLIP) runs in your browser. It reads street photos to choose wall, roof and window styles, and compares landmark models with photos before one is used. Open 3D models come from the 3D Model Repository and Sketchfab/Objaverse. Each one is scaled, turned and placed using the map. Results are saved in your browser, so the work happens once per place.
+The first time you open a place, a small vision model (TinyCLIP) runs in your browser. It reads street photos to choose wall, roof and window styles, and compares landmark models with photos before one is used. Ready-made models come first: [Offlined Landmarks 3D](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D), matched by Wikidata number, and the [3D Model Repository](https://3dmr.eu), matched by name and position. If neither has the landmark, the AI looks on Sketchfab/Objaverse, and if that fails it builds a shape itself. Each one is scaled, turned and placed using the map. Results are saved in your browser, so the work happens once per place.
 
 ## Run it yourself
 
@@ -60,10 +61,12 @@ Then go to http://localhost:4173.
 | File | What it does |
 | --- | --- |
 | `src/main.js` | Game loop, controls, screens |
+| `src/game.js` | Game mode: clock, beacons, energy cells and score |
 | `src/earth.js` | Loads map tiles, elevation and place search |
 | `src/city.js` | Builds the streets, buildings, terrain and collisions |
 | `src/bridges.js`, `src/spanfit.js` | Builds bridges and fits real bridge models onto the crossing |
 | `src/models.js`, `src/fit.js` | Finds landmark models and lines them up with the map |
+| `src/forms.js` | Builds landmarks that have no model: domes, spires, towers, forts, arches, stadiums |
 | `src/eye.js`, `src/look.js` | Reads photos with the vision model |
 | `src/lab.js`, `src/lab-physics.js` | Lab robots on MuJoCo |
 | `src/layers.js` | Layers panel |
@@ -72,7 +75,7 @@ Then go to http://localhost:4173.
 ## Known limits
 
 - Detail depends on how well a place is mapped. Remote places are generated from elevation and satellite colour.
-- Real models exist for some landmarks only. The rest are built from map data.
+- Ready-made models cover about 50 of the 212 listed places so far, and more appear as those open collections grow. For others, the AI reads the kind of building from its photo and builds that kind of shape at the size the map gives, so they are the right type but not exact copies. Natural landmarks such as waterfalls and rocks are not built yet.
 - Places outside the 212 bundled ones need an internet connection.
 
 ## Licence

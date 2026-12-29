@@ -8,6 +8,29 @@ export const ASK = {
   win: ['a building with arched windows', 'a building with plain rectangular windows', 'a building with window shutters', 'a building with many balconies'],
   type: ['small houses in a village', 'old town houses along a street', 'modern office towers', 'apartment blocks', 'a bazaar street with shops']
 };
+// what each kind of landmark looks like to the photo AI; forms.js can build every kind but the last
+export const LOOKS = {
+  mosque: ['a mosque with a big dome and minarets', 'an Islamic mausoleum with a dome'],
+  shikhara: ['a Hindu temple with a tall curved stone tower', 'an ancient carved Indian stone temple'],
+  gopuram: ['a south Indian temple with a colourful pyramid gate tower', 'a stepped pyramid temple tower covered in sculptures'],
+  stupa: ['a round white Buddhist stupa', 'a golden Buddhist pagoda spire in Thailand'],
+  pagoda: ['a Japanese or Chinese temple with curved tiled roofs', 'a Japanese castle with white walls and curved roofs', 'a palace with sweeping East Asian roofs'],
+  church: ['a Gothic cathedral with towers and spires', 'a church with two bell towers', 'a cathedral with a pointed steeple'],
+  capitol: ['a government building with a big dome and columns', 'a white church with a large dome'],
+  columns: ['an ancient Greek or Roman temple with columns', 'a building with a row of columns and a pediment'],
+  arch: ['a triumphal arch monument', 'a monumental stone gateway arch'],
+  fort: ['a fort with long stone walls and round towers', 'a red sandstone fortress with battlements'],
+  castle: ['a medieval castle on a hill with towers', 'a fairy tale castle with pointed turrets'],
+  pyramid: ['a stone pyramid', 'a stepped ancient pyramid'],
+  stadium: ['a football stadium seen from the air', 'a cricket stadium with stands'],
+  obelisk: ['a tall stone obelisk', 'a tall monument column'],
+  mast: ['a television tower with an observation deck', 'a red and white steel lattice tower'],
+  tower: ['an old stone round tower', 'a brick clock tower', 'a tall ancient brick minaret'],
+  palace: ['a large European palace with rows of windows', 'a royal palace facade with a courtyard'],
+  wheel: ['a giant ferris wheel'],
+  statue: ['a giant statue of a person', 'a statue standing on a tall pedestal'],
+  none: ['a modern glass skyscraper', 'a city street with shops', 'apartment buildings', 'a mountain landscape', 'a waterfall', 'a beach', 'a bridge over a river', 'ruins of old walls', 'a museum exhibit', 'a map or logo', 'a modern building', 'a garden with trees', 'a skyline of a city']
+};
 export const NAMES = { wall: ['plaster', 'brick', 'stone', 'concrete', 'glass', 'timber', 'marble'], roof: ['tile', 'slate', 'flat'], win: ['arched', 'plain', 'shutters', 'balconies'], type: ['village', 'townhouse', 'tower', 'block', 'bazaar'] };
 const soft = (v, t = 60) => { const m = Math.max(...v), e = v.map(x => Math.exp((x - m) * t)), s = e.reduce((a, b) => a + b, 0); return e.map(x => +(x / s).toFixed(3)); };
 
@@ -26,6 +49,11 @@ export function colours(px, n) {
   const B = new Map(); for (let j = n * .15 | 0; j < n * .8; j += 2) for (let i = 0; i < n; i += 2) { const k = (j * n + i) * 4, r = px[k], g = px[k + 1], b = px[k + 2], hi = Math.max(r, g, b), lo = Math.min(r, g, b), sat = hi ? (hi - lo) / hi : 0; if (hi < 62 || lo > 247 || b > r * 1.06 && b >= g && sat > .08 || g > r * 1.03 && g > b * 1.1 || sat > .72) continue; const q = (r >> 4) << 8 | (g >> 4) << 4 | b >> 4, w = 1 - Math.abs(j / n - .45); const v = B.get(q) || [0, 0, 0, 0]; v[0] += w; v[1] += r * w; v[2] += g * w; v[3] += b * w; B.set(q, v); }
   const l = [...B.values()].map(v => [v[0] * (1 + (v[1] - v[3]) / v[0] / 140), v[1] / v[0], v[2] / v[0], v[3] / v[0]]).sort((a, b) => b[0] - a[0]), out = []; for (const v of l) { if (out.some(o => Math.hypot(o[1] - v[1], o[2] - v[2], o[3] - v[3]) < 34)) continue; out.push(v); if (out.length === 4) break; } return out.map(v => '#' + v.slice(1).map(x => Math.round(Math.min(238, x * 1.06)).toString(16).padStart(2, '0')).join(''));
 }
+// the colour of a landmark's top: the commonest colour high in the middle of the photo that is not sky
+export function crown(px, n) { const B = new Map(); for (let j = n * .1 | 0; j < n * .46; j += 2) for (let i = n * .3 | 0; i < n * .7; i += 2) { const k = (j * n + i) * 4, r = px[k], g = px[k + 1], b = px[k + 2], hi = Math.max(r, g, b); if (hi < 50 || Math.min(r, g, b) > 243 || b > r * 1.08 && b >= g * .98) continue; const q = (r >> 5) << 6 | (g >> 5) << 3 | b >> 5, v = B.get(q) || [0, 0, 0, 0]; v[0]++; v[1] += r; v[2] += g; v[3] += b; B.set(q, v); } const v = [...B.values()].sort((a, b) => b[0] - a[0])[0]; return v && v[0] > 30 ? '#' + v.slice(1).map(x => Math.round(x / v[0]).toString(16).padStart(2, '0')).join('') : null; }
+// the wall colour of one landmark: the commonest colour that is not also the colour of its sky, so a grey day does not make a brown building white
+export function wallOf(px, n) { let r = 0, g = 0, b = 0, m = 0; for (let j = 0; j < n * .06; j++) for (let i = 0; i < n; i += 2) { const k = (j * n + i) * 4; r += px[k]; g += px[k + 1]; b += px[k + 2]; m++; } const all = colours(px, n), far = all.filter(c => Math.hypot(parseInt(c.slice(1, 3), 16) / 1.06 - r / m, parseInt(c.slice(3, 5), 16) / 1.06 - g / m, parseInt(c.slice(5, 7), 16) / 1.06 - b / m) > 48); return far[0] || all[0]; }
+export const formScores = (e, words) => words.form.map(w => Math.max(...w.map(x => dot(e, x))));
 export const SIZE = 224, MEAN = [.48145466, .4578275, .40821073], STD = [.26862954, .26130258, .27577711];
 // px: RGBA of a 224 x 224 picture → the model's input
 export function tensor(px) { const n = SIZE * SIZE, f = new Float32Array(n * 3); for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++) f[c * n + i] = (px[i * 4 + c] / 255 - MEAN[c]) / STD[c]; return f; }

@@ -1,7 +1,7 @@
 // What the AI works out for a place is kept in this browser, so it is only ever worked out once.
 // 'notes' holds small answers (photo readings, which model fits a landmark, "nothing suitable"), 'files' holds the model files.
-const V = 'v5:', DAY = 864e5; let db;
-const open = () => db ||= new Promise((ok, no) => { const q = indexedDB.open('mirror-world', 1); q.onupgradeneeded = () => { q.result.createObjectStore('notes'); q.result.createObjectStore('files'); }; q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
+const V = 'v7:', DAY = 864e5; let db;
+const open = () => db ||= new Promise((ok, no) => { const q = indexedDB.open('mirror-world', 1); q.onupgradeneeded = () => { q.result.createObjectStore('notes'); q.result.createObjectStore('files'); }; q.onsuccess = () => { const d = q.result; ok(d); try { const t = d.transaction(['notes', 'files'], 'readwrite'), n = t.objectStore('notes'), k = n.getAllKeys(); k.onsuccess = () => { const old = k.result.filter(x => !String(x).startsWith(V)); if (old.length) { for (const x of old) n.delete(x); t.objectStore('files').clear(); } }; } catch { /* tidying can wait */ } }; q.onerror = () => no(q.error); });
 const run = async (s, mode, f) => { const d = await open(); return new Promise((ok, no) => { const t = d.transaction(s, mode), q = f(t.objectStore(s)); t.oncomplete = () => ok(q?.result); t.onerror = t.onabort = () => no(t.error); }); };
 export async function recall(key) { try { const v = await run('notes', 'readonly', s => s.get(V + key)); return v && (!v.till || v.till > Date.now()) ? v : null; } catch { return null; } }
 export async function keep(key, v, days = 0) { try { await run('notes', 'readwrite', s => s.put({ ...v, at: Date.now(), till: days && Date.now() + days * DAY }, V + key)); return true; } catch { return false; } }

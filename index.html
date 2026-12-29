@@ -14,14 +14,15 @@
   <nav id="tabs" class="scroll" role="tablist"></nav>
   <div id="pane"></div>
   <dl id="stats"></dl>
+  <div id="play" role="group" aria-label="How to play"><button data-play="explore" aria-pressed="true">Explore<small>Roam freely, endless rocket</small></button><button data-play="game" aria-pressed="false">Game<small>Beat the clock for points</small></button></div>
   <button id="go" class="go">Pilot it</button>
 </section>
 
 <section id="hud" aria-label="Pilot display">
-  <div id="card"><button id="cardt" aria-expanded="true" aria-controls="tests"><span>Test sheet</span><i id="cardn"></i></button><ol id="tests"></ol></div>
+  <div id="card"><button id="cardt" aria-expanded="true" aria-controls="tests"><span></span><i id="cardn"></i></button><p id="goal"><svg id="way" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 20 21 12 16.5 4 21Z"/></svg>Beacon <b id="far"></b></p><ol id="tests"></ol></div>
   <div id="gauge"><span id="spd">0</span> km/h <i id="alt"></i><div id="fuel"><i></i></div></div>
   <p id="keys"><kbd>W A S D</kbd> walk <kbd>Space</kbd> <span id="kj">jump</span> <kbd>J</kbd> left arm <kbd>K</kbd> right arm <span id="kb"><kbd>L</kbd> rails</span> <kbd>Drag</kbd> look</p>
-  <div id="acts"><button id="shopb">Workshop</button><button id="reset">Restore city</button></div>
+  <div id="acts"><button id="playb">Play a game</button><button id="shopb">Workshop</button><button id="reset">Restore city</button></div>
   <div id="stick"><i></i></div><div id="pads"><button data-k="KeyJ">Left arm</button><button data-k="KeyK">Right arm</button><button data-k="Space">Jump</button><button data-k="KeyL" id="padB">Rails</button></div>
 </section>
 <section id="lab" aria-label="Robot lab">
@@ -37,6 +38,7 @@
   <div id="labprog"><span id="labnext"></span><div id="labline"></div></div>
 </section>
 <div id="verdict" role="dialog" aria-label="Test result" hidden><h2></h2><p id="vwhy"></p><p><b>Try this:</b> <span id="vfix"></span></p><div class="row"><button id="vedit" class="hotb">Change the robot</button><button id="vagain">Run again</button></div></div>
+<div id="over" role="dialog" aria-label="Game result" hidden><h2 id="overh"></h2><p id="overp"></p><div class="row"><button id="again" class="hotb">Play again</button><button id="free">Explore freely</button></div></div>
 <section id="atlas" role="dialog" aria-label="Choose a place on Earth">
   <div class="top"><h2>Go anywhere on Earth</h2><button id="near" aria-pressed="false">Street map</button><button id="atlasx">Close</button></div>
   <input id="find" type="search" placeholder="Address, landmark or map link" aria-label="Search an address, landmark, town, coordinates or map link" autocomplete="off" spellcheck="false">
