@@ -36,7 +36,7 @@ All of these are from the game itself.
 ## What you can do
 
 - **Giants:** pick a head, body, arms and legs, then walk, fly, punch and fire your way through a real city. Towers topple, and the rubble clears itself after a few seconds.
-- **Explore or Game:** Explore is the default, with no clock and a rocket that never runs out. Game is a race: reach beacons for more time, grab energy cells to refill the rocket, and fell buildings for points. Your best score is kept in the browser.
+- **Explore, Game or Fight:** Explore is the default, with no clock and a rocket that never runs out. Game is a race: reach beacons for more time, grab energy cells to refill the rocket, and fell buildings for points. In Fight, a rival robot hunts you through the city, and each one you beat is followed by a stronger one. Your best results are kept in the browser.
 - **Lab:** build a small wheeled or six-legged robot and test it with MuJoCo, the physics engine used in robotics research. Motor torque, power, tilt and wheel slip are shown live.
 - **The whole Earth:** search an address, a landmark, coordinates or a map link and land on that exact spot. Streets, buildings, hills, water and railways come from open map data.
 - **Bridges:** each deck runs at a sensible height, and you can walk or drive over it. Suspension, cable-stayed, cantilever, arch and stone bridges are built from their known type and measurements.
@@ -62,6 +62,7 @@ Then go to http://localhost:4173.
 | --- | --- |
 | `src/main.js` | Game loop, controls, screens |
 | `src/game.js` | Game mode: clock, beacons, energy cells and score |
+| `src/fight.js` | Fight mode: the rival robot, its AI and the damage |
 | `src/earth.js` | Loads map tiles, elevation and place search |
 | `src/city.js` | Builds the streets, buildings, terrain and collisions |
 | `src/bridges.js`, `src/spanfit.js` | Builds bridges and fits real bridge models onto the crossing |
